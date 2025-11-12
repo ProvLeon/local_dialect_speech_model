@@ -174,6 +174,8 @@ def run_enhanced_training(data_dir="data/processed", model_dir="data/models/enha
     """Run enhanced model training"""
     from train_enhanced_model import train_enhanced_model
 
+import utils.transport
+import utils.session
     logger.info("Starting enhanced model training...")
     model, trainer, test_acc = train_enhanced_model(data_dir, model_dir, epochs)
     logger.info(f"Enhanced model training complete with {test_acc:.2f}% test accuracy!")
